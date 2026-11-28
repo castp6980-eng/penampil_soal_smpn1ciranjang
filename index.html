@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#0ea5e9">
 <title>Ujian Online — Sistem Ujian Digital</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@600;700&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 
@@ -450,6 +451,111 @@ b .ar, strong .ar { font-weight: 700; }
 .q-text .katex-display, .opt-text .katex-display { margin: .6em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .opt-text .katex-display { text-align: left; }
 .opt-text .katex-display > .katex { text-align: left; }
+</style>
+<style id="tema-langit-emas">
+/* ═══════════ TEMA: BIRU LANGIT · PLAT EMAS · PARTIKEL EMAS ═══════════ */
+:root {
+  --navy: #0c4a6e;  --navy-light: #0369a1;
+  --accent: #0284c7; --accent-soft: #e0f2fe; --accent-mid: #38bdf8;
+  --bg: #e6f5ff; --border: #bae6fd; --text: #0c2a43; --muted: #4a6a85;
+  --shadow: 0 6px 28px rgba(2,132,199,.16);
+  --violet: #0284c7; --violet-deep: #075985;
+  --tosca: #0ea5e9; --tosca-deep: #0369a1;
+  --gold: #d4af37; --gold-light: #f5d77a;
+  --gold-plate: linear-gradient(135deg,#fff4b0 0%,#f7d046 22%,#d4a017 48%,#8a6508 62%,#f7d046 82%,#fff4b0 100%);
+  --sky-deep: linear-gradient(160deg,#075985 0%,#0284c7 55%,#38bdf8 100%);
+}
+body {
+  background:
+    radial-gradient(700px 380px at 12% 0%, rgba(255,255,255,.85), transparent 65%),
+    radial-gradient(600px 340px at 92% 8%, rgba(255,255,255,.7), transparent 65%),
+    radial-gradient(800px 500px at 100% 100%, rgba(247,208,70,.16), transparent 60%),
+    linear-gradient(180deg,#b5e0fa 0%,#dcf1ff 42%,#f1faff 100%);
+  background-attachment: fixed;
+}
+
+/* ── Splash & loader ── */
+#splash { background: var(--sky-deep); }
+#splash::before { background: radial-gradient(ellipse 60% 50% at 20% 30%,rgba(255,255,255,.35) 0%,transparent 70%), radial-gradient(ellipse 50% 60% at 82% 72%,rgba(247,208,70,.25) 0%,transparent 70%); }
+.splash-subtitle { color: rgba(255,255,255,.92); text-shadow: 0 1px 3px rgba(7,89,133,.6); }
+.splash-status { color: rgba(255,255,255,.88); }
+.splash-dev { color: #0c4a6e; opacity: .75; }
+.splash-title { text-shadow: 0 2px 10px rgba(7,89,133,.55); }
+.splash-title span, .room-loader-title span { background: linear-gradient(135deg,#fff4b0,#f7d046 45%,#d4a017); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.splash-progress-track { background: rgba(255,255,255,.28); }
+.splash-progress-fill, .room-loader-bar-fill { background: linear-gradient(90deg,#fff4b0,#f7d046,#d4a017); box-shadow: 0 0 10px rgba(247,208,70,.9); }
+.splash-logo-ring, .cover-logo-wrap, .brand-logo {
+  background: linear-gradient(145deg,#0c4a6e,#0369a1) padding-box, linear-gradient(135deg,var(--gold-1),var(--gold-3) 35%,var(--gold-4) 55%,var(--gold-2) 80%,var(--gold-1)) border-box !important;
+  background-size: 100% 100%, 200% 200% !important;
+}
+#room-loading-overlay { background: rgba(7,89,133,.86); }
+.room-loader-sub { color: rgba(255,255,255,.85); }
+.door-frame { border-color: #f7d046; box-shadow: 0 0 0 1px rgba(255,244,176,.5), 0 0 30px rgba(247,208,70,.35); }
+.door-leaf { background: linear-gradient(160deg,#38bdf8 0%,#0369a1 100%); border-right-color: rgba(247,208,70,.6); }
+.door-knob { background: radial-gradient(circle at 35% 35%,#fff4b0,#d4a017); box-shadow: 0 0 8px rgba(247,208,70,.9); }
+.door-light { background: radial-gradient(ellipse at center,rgba(247,208,70,.4) 0%,rgba(247,208,70,.06) 60%,transparent 100%); }
+.door-floor::before { background: linear-gradient(90deg,transparent 0%,rgba(247,208,70,.5) 20%,rgba(247,208,70,.85) 50%,rgba(247,208,70,.5) 80%,transparent 100%); }
+
+/* ── Sampul ── */
+.cover-banner { background: linear-gradient(135deg,#075985 0%,#0284c7 55%,#38bdf8 100%); border-bottom: 3px solid var(--gold); }
+.cover-title { color: #fff; text-shadow: 0 2px 8px rgba(7,89,133,.6); }
+
+/* ── Plat emas: kartu, bingkai ── */
+.cover-card, .login-card, .q-card, .submit-card, .modal-box {
+  border: 2.5px solid transparent;
+  background: linear-gradient(180deg,#ffffff,#f4fbff) padding-box, var(--gold-plate) border-box;
+  box-shadow: 0 10px 34px rgba(2,132,199,.2), 0 0 0 1px rgba(255,244,176,.7) inset, 0 0 22px rgba(247,208,70,.18);
+}
+.timer-bar { border: 1.5px solid rgba(212,175,55,.7); }
+.palette-sheet { border-top: 3px solid var(--gold); }
+
+/* ── Header ujian: biru langit + plat emas ── */
+.exam-header {
+  border: 3px solid transparent;
+  background: linear-gradient(135deg,#075985 0%,#0284c7 60%,#0ea5e9 100%) padding-box, var(--gold-plate) border-box;
+  box-shadow: 0 8px 26px rgba(2,132,199,.3), 0 0 18px rgba(247,208,70,.25);
+}
+.exam-header .stu-info h2 { color: #fff; text-shadow: 0 1px 3px rgba(7,63,105,.6); }
+.exam-header .stu-info p { color: rgba(255,255,255,.9); }
+
+/* ── Label berplat emas ── */
+.q-number-tag, .mapel-badge, .cover-year {
+  background: var(--gold-plate); color: #4a3500; border: 1px solid #8a6508;
+  text-shadow: 0 1px 0 rgba(255,244,176,.75);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 2px 6px rgba(138,101,8,.3);
+}
+.cover-year { letter-spacing: .1em; }
+
+/* ── Tombol ── */
+.btn-primary, .cover-start-btn, .btn-nav.next, .modal-btn.primary {
+  background: linear-gradient(135deg,#0369a1,#0ea5e9); border: 1px solid rgba(212,175,55,.85); color: #fff;
+  box-shadow: 0 6px 20px rgba(2,132,199,.35);
+}
+.btn-primary:hover:not(:disabled), .cover-start-btn:hover, .btn-nav.next:hover:not(:disabled), .modal-btn.primary:hover {
+  background: linear-gradient(135deg,#075985,#0284c7); border-color: #f7d046; color: #fff;
+  box-shadow: 0 8px 28px rgba(247,208,70,.45), 0 6px 20px rgba(2,132,199,.35);
+}
+.btn-submit, .modal-btn.success {
+  background: var(--gold-plate); color: #4a3500; border: 1px solid #8a6508;
+  text-shadow: 0 1px 0 rgba(255,244,176,.75); box-shadow: 0 6px 20px rgba(138,101,8,.35), inset 0 1px 0 rgba(255,255,255,.7);
+}
+.btn-submit:hover:not(:disabled), .modal-btn.success:hover { background: var(--gold-plate); filter: brightness(1.06); box-shadow: 0 8px 26px rgba(247,208,70,.6); }
+.btn-nav:hover:not(:disabled) { border-color: var(--gold); color: var(--navy-light); }
+
+/* ── Form, pilihan jawaban, nomor soal, progres ── */
+.field input:focus, .field select:focus, .manual-field input:focus, .submit-card input:focus { border-color: var(--accent-mid); box-shadow: 0 0 0 3px rgba(56,189,248,.28); }
+.option-label:hover { border-color: var(--accent-mid); background: #f0f9ff; }
+.option-item input[type="radio"]:checked + .option-label { border-color: var(--accent); background: linear-gradient(135deg,#e0f2fe,#f0f9ff); box-shadow: 0 0 0 2px rgba(212,175,55,.65); }
+.q-num.current, .q-num.answered.current { background: var(--accent); border-color: var(--gold); color: #fff; box-shadow: 0 0 0 3px rgba(212,175,55,.5); }
+.progress-fill, .timer-bar-fill { background: linear-gradient(90deg,#0284c7,#38bdf8,#f7d046); }
+.cover-card::before { background: linear-gradient(90deg,#0284c7,var(--gold),#38bdf8,var(--gold),#0284c7); }
+::selection { background: rgba(247,208,70,.45); }
+:focus-visible { outline-color: var(--gold); }
+
+/* ── Partikel emas ── */
+.gold-particles { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.gold-particles.back  { z-index: -1; }
+.gold-particles.front { z-index: 5; }
 </style>
 </head>
 <body>
@@ -1437,7 +1543,7 @@ function validasiKirim() {
     : 'Semua soal telah dijawab. Konfirmasi pengiriman?';
   showModal({
     icon: unanswered > 0 ? '⚠️' : '📤',
-    iconBg: unanswered > 0 ? '#fef3c7' : '#ede9fe',
+    iconBg: unanswered > 0 ? '#fef3c7' : '#e0f2fe',
     title: unanswered > 0 ? 'Ada Soal Belum Dijawab' : 'Kirim Jawaban?',
     sub: msg,
     buttons: [{ label: 'Batal', cls: 'ghost' }, { label: 'Ya, Kirim Sekarang', cls: 'primary', action: prosesSelesai }],
@@ -1663,7 +1769,7 @@ function toast(type, title, msg, duration = 4000) {
 
 /* ═══════════════ MODAL ═══════════════ */
 function showModal(opts) {
-  document.getElementById('modal-icon').style.background = opts.iconBg || '#ede9fe';
+  document.getElementById('modal-icon').style.background = opts.iconBg || '#e0f2fe';
   document.getElementById('modal-icon').innerHTML    = opts.icon  || '';
   document.getElementById('modal-title').textContent = opts.title || '';
   document.getElementById('modal-sub').innerHTML     = opts.sub   || '';
@@ -1815,5 +1921,84 @@ function parseMath(s) {
   return s;
 }
 </script>
+<script id="partikel-emas">
+/* Partikel emas melayang: lapisan belakang (besar, lembut) + lapisan depan (kecil, jarang) */
+(function () {
+  if (window.__partikelEmas) return; window.__partikelEmas = true;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function bikinSprite(jenis) {
+    var s = 64, c = document.createElement('canvas'); c.width = c.height = s;
+    var x = c.getContext('2d'), g;
+    g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+    if (jenis === 'glow') {
+      g.addColorStop(0, 'rgba(255,251,215,1)'); g.addColorStop(.18, 'rgba(255,226,120,.95)');
+      g.addColorStop(.45, 'rgba(247,208,70,.35)'); g.addColorStop(1, 'rgba(212,160,23,0)');
+      x.fillStyle = g; x.fillRect(0, 0, s, s);
+    } else {
+      g.addColorStop(0, 'rgba(247,208,70,.45)'); g.addColorStop(.5, 'rgba(247,208,70,.12)'); g.addColorStop(1, 'rgba(247,208,70,0)');
+      x.fillStyle = g; x.fillRect(0, 0, s, s);
+      var g2 = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+      g2.addColorStop(0, '#fffbe0'); g2.addColorStop(.6, '#f7d046'); g2.addColorStop(1, '#d4a017');
+      x.fillStyle = g2; x.beginPath(); x.moveTo(32, 1);
+      x.quadraticCurveTo(35, 29, 63, 32); x.quadraticCurveTo(35, 35, 32, 63);
+      x.quadraticCurveTo(29, 35, 1, 32); x.quadraticCurveTo(29, 29, 32, 1); x.fill();
+    }
+    return c;
+  }
+  var sprGlow = bikinSprite('glow'), sprStar = bikinSprite('star');
+
+  function Lapisan(kelas, maks, luas, ukMin, ukMax, alfaMaks) {
+    var cv = document.createElement('canvas'); cv.className = 'gold-particles ' + kelas;
+    cv.setAttribute('aria-hidden', 'true'); document.body.appendChild(cv);
+    var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = 1, ps = [];
+    function acak(a, b) { return a + Math.random() * (b - a); }
+    function baru(awal) {
+      return { x: acak(0, W), y: awal ? acak(0, H) : H + 30, r: acak(ukMin, ukMax),
+        vy: acak(.12, .42), vx: acak(-.12, .12), fase: acak(0, 6.28), kec: acak(.6, 1.8),
+        bintang: Math.random() < .35, a: acak(.45, 1) * alfaMaks };
+    }
+    function ukur() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = window.innerWidth; H = window.innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.max(10, Math.min(maks, Math.round(W * H / luas)));
+      while (ps.length < n) ps.push(baru(true));
+      ps.length = n;
+    }
+    ukur(); window.addEventListener('resize', ukur);
+    this.gambar = function (t, dt) {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < ps.length; i++) {
+        var p = ps[i];
+        if (!reduce) {
+          p.y -= p.vy * dt; p.x += (p.vx + Math.sin(t / 1800 + p.fase) * .12) * dt;
+          if (p.y < -30 || p.x < -30 || p.x > W + 30) ps[i] = p = baru(false);
+        }
+        var kerlip = .55 + .45 * Math.sin(t / 1000 * p.kec + p.fase);
+        ctx.globalAlpha = Math.max(0, p.a * kerlip);
+        var d = p.r * 2;
+        ctx.drawImage(p.bintang ? sprStar : sprGlow, p.x - p.r, p.y - p.r, d, d);
+      }
+      ctx.globalAlpha = 1;
+    };
+  }
+
+  function mulai() {
+    var belakang = new Lapisan('back', 80, 15000, 5, 15, .85);
+    var depan = new Lapisan('front', 26, 42000, 3, 8, .7);
+    var terakhir = performance.now();
+    function loop(t) {
+      var dt = Math.min((t - terakhir) / 16.67, 3); terakhir = t;
+      if (!document.hidden) { belakang.gambar(t, dt); depan.gambar(t, dt); }
+      if (!reduce) requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+    if (reduce) { /* gambar sekali saja, tanpa gerak */ requestAnimationFrame(function (t) { belakang.gambar(t, 0); depan.gambar(t, 0); }); }
+  }
+  if (document.body) mulai(); else document.addEventListener('DOMContentLoaded', mulai);
+})();
+</script>
+
 </body>
 </html>
